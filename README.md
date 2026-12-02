@@ -24,7 +24,7 @@ java Connect4
 - 6 x 7 board printed in the terminal, with column numbers on top
 - Turn switching between Player 1 and Player 2
 - Win detection in all four directions: horizontal, vertical, and both diagonals
-- Draw detection when the board is full
+- Draw detection when the board is full and there is no winner
 - Invalid move check: if the column is full or out of range, the same player tries again
 
 ## Example
